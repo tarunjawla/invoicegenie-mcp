@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "invoicegenie": {
+      "url": "https://api.invoicegenie.in/mcp"
+    }
+  }
+}

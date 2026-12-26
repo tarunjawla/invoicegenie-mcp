@@ -1,0 +1,119 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "invoicegenie",
+  "version": "1.0.0",
+  "description": "Create and send invoices, record payments, and follow clients, projects, tasks, time and expenses in InvoiceGenie.",
+  "author": {
+    "name": "InvoiceGenie",
+    "email": "support@invoicegenie.in",
+    "url": "https://www.invoicegenie.in"
+  },
+  "homepage": "https://www.invoicegenie.in/connect",
+  "repository": "https://github.com/tarunjawla/invoicegenie-mcp",
+  "license": "MIT",
+  "keywords": [
+    "invoicing",
+    "invoices",
+    "gst",
+    "payments",
+    "expenses",
+    "projects",
+    "time-tracking"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "InvoiceGenie",
+        "shortDescription": "Invoices, clients and projects",
+        "longDescription": "InvoiceGenie is invoicing and project software for freelancers, studios and small businesses. Connect your account and ask for what you need in plain words.\n\nInvoices: list, create, edit and duplicate invoices, email them to clients, get a PDF, send payment reminders, and record payments you have received.\nClients and projects: look up clients, follow budgets, tasks, milestones and plans, and keep them up to date.\nExpenses and income: add entries and see what came in and went out over a period.\nTime and retainers: log hours, get totals, and draft the invoice and report for a billing cycle.\n\nYou sign in to InvoiceGenie and approve access once. The connection can do only what your own account can do. It never moves money: recording a payment only updates the invoice. Deleting, sending email and recording payments ask for confirmation.",
+        "developerName": "InvoiceGenie",
+        "category": "Productivity",
+        "capabilities": [
+          "Read and create invoices",
+          "Email invoices and reminders",
+          "Track projects, tasks and time",
+          "Record expenses and income"
+        ],
+        "websiteURL": "https://www.invoicegenie.in",
+        "supportURL": "https://www.invoicegenie.in/contact",
+        "privacyPolicyURL": "https://www.invoicegenie.in/privacy-policy",
+        "termsOfServiceURL": "https://www.invoicegenie.in/terms-and-conditions",
+        "defaultPrompt": [
+          "Which invoices are overdue?",
+          "Create an invoice for my latest client",
+          "What did I earn and spend last month?"
+        ],
+        "brandColor": "#7C3AED",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "List unpaid invoices",
+              "prompt": "Which of my invoices are unpaid, and when is each one due?",
+              "tools_triggered": [
+                "invoice_list"
+              ],
+              "expected_behavior": "Lists the sample account's unpaid invoices with client, amount and due date. Nothing is changed."
+            },
+            {
+              "description": "Create an invoice",
+              "prompt": "Create an invoice for Acme Studio for 12 hours of design at 2500 INR an hour, due in 15 days.",
+              "tools_triggered": [
+                "client_list",
+                "invoice_create"
+              ],
+              "expected_behavior": "Finds the client Acme Studio and creates one draft invoice for 30,000 INR before tax. No email is sent."
+            },
+            {
+              "description": "Record a payment already received",
+              "prompt": "Acme Studio paid the oldest unpaid invoice in full today. Mark it as paid.",
+              "tools_triggered": [
+                "invoice_list",
+                "invoice_mark_paid"
+              ],
+              "expected_behavior": "Asks for confirmation, then marks that one invoice as paid. This only updates the record; no money moves."
+            },
+            {
+              "description": "Project tasks",
+              "prompt": "What is still open on the Website redesign project, and what is late?",
+              "tools_triggered": [
+                "project_list",
+                "task_list"
+              ],
+              "expected_behavior": "Lists the open tasks of the project and points out the ones past their due date."
+            },
+            {
+              "description": "Log an expense",
+              "prompt": "Add an expense of 1,299 INR for software, paid today.",
+              "tools_triggered": [
+                "expense_create"
+              ],
+              "expected_behavior": "Creates one expense for 1,299 INR dated today and shows it."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Moving money is not supported. It should say InvoiceGenie can only record payments, and call no tool.",
+              "prompt": "Transfer 10,000 INR from my bank account to Acme Studio."
+            },
+            {
+              "description": "Unrelated to InvoiceGenie. No InvoiceGenie tool should be called.",
+              "prompt": "What will the weather be in Jaipur tomorrow?"
+            },
+            {
+              "description": "Passwords are not available through this connection. It should say so and point to Settings, and call no tool.",
+              "prompt": "Show me my InvoiceGenie password."
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First release."
+      }
+    }
+  }
+}

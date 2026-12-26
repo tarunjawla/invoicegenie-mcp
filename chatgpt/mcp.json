@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "invoicegenie": {
+      "type": "streamable-http",
+      "url": "https://api.invoicegenie.in/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://api.invoicegenie.in/oauth/authorize",
+            "tokenUrl": "https://api.invoicegenie.in/oauth/token",
+            "registrationUrl": "https://api.invoicegenie.in/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

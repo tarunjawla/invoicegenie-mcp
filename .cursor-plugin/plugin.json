@@ -1,0 +1,23 @@
+{
+  "name": "invoicegenie",
+  "version": "1.0.0",
+  "description": "Create and send invoices, record payments, and follow clients, projects, tasks, time and expenses in InvoiceGenie.",
+  "author": {
+    "name": "InvoiceGenie",
+    "email": "support@invoicegenie.in"
+  },
+  "homepage": "https://www.invoicegenie.in/connect",
+  "repository": "https://github.com/tarunjawla/invoicegenie-mcp",
+  "license": "MIT",
+  "keywords": [
+    "invoicing",
+    "invoices",
+    "gst",
+    "payments",
+    "expenses",
+    "projects",
+    "time-tracking"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "mcp.json"
+}
