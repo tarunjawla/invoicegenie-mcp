@@ -23,5 +23,11 @@
       "type": "http",
       "url": "https://api.invoicegenie.in/mcp"
     }
-  }
+  },
+  "displayName": "InvoiceGenie",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.invoicegenie.in/privacy-policy",
+  "supportUrl": "https://www.invoicegenie.in/contact",
+  "documentationUrl": "https://www.invoicegenie.in/connect",
+  "termsOfServiceUrl": "https://www.invoicegenie.in/terms-and-conditions"
 }
