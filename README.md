@@ -1,6 +1,6 @@
 # InvoiceGenie for AI apps
 
-Use [InvoiceGenie](https://www.invoicegenie.in) from Claude, ChatGPT, Cursor and any other app that supports the Model Context Protocol. Create and send invoices, record payments you've received, and follow clients, projects, tasks, time and expenses.
+Use [InvoiceGenie](https://www.invoicegenie.in) from Claude, ChatGPT, Codex, Cursor, Grok and any other app that supports the Model Context Protocol. Create and send invoices, record payments you've received, and follow clients, projects, tasks, time and expenses.
 
 This repository holds only the plugin files. The server is hosted at:
 
@@ -15,6 +15,8 @@ You need an InvoiceGenie account ([create one free](https://www.invoicegenie.in/
 - **Cursor:** install this plugin, then press Connect next to InvoiceGenie in the MCP settings.
 - **Claude:** Settings → Connectors → add a custom connector → paste the address.
 - **Claude Code:** `claude mcp add --transport http invoicegenie https://api.invoicegenie.in/mcp`, then type `/mcp` to sign in.
+- **Codex:** `codex mcp add invoicegenie --url https://api.invoicegenie.in/mcp`, then `codex mcp login invoicegenie`.
+- **Grok:** [grok.com/connectors](https://grok.com/connectors) → New Connector → Custom → paste the address.
 - **Anything else:** add a remote MCP server over HTTP with the address above.
 
 The full guide is at [invoicegenie.in/connect](https://www.invoicegenie.in/connect).
@@ -43,5 +45,5 @@ MIT, for the files in this repository.
 | Path | For |
 | --- | --- |
 | `.cursor-plugin/plugin.json`, `mcp.json`, `assets/` | Cursor |
-| `chatgpt/` | ChatGPT (upload the contents of this folder as a ZIP) |
+| `chatgpt/` | ChatGPT and Codex (upload the contents of this folder as a ZIP) |
 | `server.json` | The official MCP Registry |
