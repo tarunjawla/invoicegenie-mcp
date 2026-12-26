@@ -5,7 +5,6 @@
   "description": "Create and send invoices, record payments, and follow clients, projects, tasks, time and expenses in InvoiceGenie.",
   "author": {
     "name": "InvoiceGenie",
-    "email": "tarun@invoicegenie.in",
     "url": "https://www.invoicegenie.in"
   },
   "homepage": "https://www.invoicegenie.in/connect",

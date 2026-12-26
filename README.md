@@ -27,15 +27,23 @@ The full guide is at [invoicegenie.in/connect](https://www.invoicegenie.in/conne
 - Create an invoice for Acme for 12 hours of design at ₹2,500 an hour, due in 15 days.
 - What's left to do on the website project, and what's late?
 
-## Access and safety
+## What the tools can do in your name
+
+- **Read:** your invoices, clients, projects, tasks, plans, time, expenses, income and app releases.
+- **Add and change:** all of those, including assigning tasks to project members and switching project automation on or off. With automatic reminders on, InvoiceGenie emails payment reminders by itself.
+- **Send:** email an invoice or a payment reminder to your client. This asks for confirmation.
+- **Publish:** show a work report to your client in their portal. This asks for confirmation.
+- **Delete:** invoices, clients, projects, tasks, milestones, plans, time entries, expenses, income, releases and links. This asks for confirmation, except for removing one item from a checklist.
+- **Record payments:** mark an invoice as paid or part paid. This asks for confirmation and only updates the invoice.
+- **Never:** move money, start a payment, or show your password.
+
+## Access and data
 
 - A connection can do only what your own account can do.
-- It never moves money. Recording a payment only updates the invoice.
-- Deleting, sending email and recording payments ask for confirmation.
 - The plugin sends requests only to `api.invoicegenie.in`, with the details your app passes to a tool. It runs no code on your computer.
 - Disconnect at any time in InvoiceGenie: Settings → API & Tokens.
 
-[Privacy policy](https://www.invoicegenie.in/privacy-policy) · [Terms](https://www.invoicegenie.in/terms-and-conditions) · tarun@invoicegenie.in
+[Privacy policy](https://www.invoicegenie.in/privacy-policy) · [Terms](https://www.invoicegenie.in/terms-and-conditions) · [Contact](https://www.invoicegenie.in/contact)
 
 ## License
 
