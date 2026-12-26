@@ -46,6 +46,6 @@ MIT, for the files in this repository.
 | Path | For |
 | --- | --- |
 | `.cursor-plugin/plugin.json`, `mcp.json`, `assets/` | Cursor |
-| `.claude-plugin/plugin.json` | Claude Code |
+| `claude-code/` | Claude Code |
 | `chatgpt/` | ChatGPT and Codex (upload the contents of this folder as a ZIP) |
 | `server.json` | The official MCP Registry |
