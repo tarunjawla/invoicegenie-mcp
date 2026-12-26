@@ -32,9 +32,10 @@ The full guide is at [invoicegenie.in/connect](https://www.invoicegenie.in/conne
 - A connection can do only what your own account can do.
 - It never moves money. Recording a payment only updates the invoice.
 - Deleting, sending email and recording payments ask for confirmation.
+- The plugin sends requests only to `api.invoicegenie.in`, with the details your app passes to a tool. It runs no code on your computer.
 - Disconnect at any time in InvoiceGenie: Settings → API & Tokens.
 
-[Privacy policy](https://www.invoicegenie.in/privacy-policy) · [Terms](https://www.invoicegenie.in/terms-and-conditions) · support@invoicegenie.in
+[Privacy policy](https://www.invoicegenie.in/privacy-policy) · [Terms](https://www.invoicegenie.in/terms-and-conditions) · tarun@invoicegenie.in
 
 ## License
 
@@ -45,5 +46,6 @@ MIT, for the files in this repository.
 | Path | For |
 | --- | --- |
 | `.cursor-plugin/plugin.json`, `mcp.json`, `assets/` | Cursor |
+| `.claude-plugin/plugin.json` | Claude Code |
 | `chatgpt/` | ChatGPT and Codex (upload the contents of this folder as a ZIP) |
 | `server.json` | The official MCP Registry |
