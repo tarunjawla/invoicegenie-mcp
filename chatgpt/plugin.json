@@ -52,44 +52,31 @@
             {
               "description": "List unpaid invoices",
               "prompt": "Which of my invoices are unpaid, and when is each one due?",
-              "tools_triggered": [
-                "invoice_list"
-              ],
+              "tools_triggered": "invoice_list",
               "expected_behavior": "Lists the sample account's unpaid invoices with client, amount and due date. Nothing is changed."
             },
             {
               "description": "Create an invoice",
               "prompt": "Create an invoice for Acme Studio for 12 hours of design at 2500 INR an hour, due in 15 days.",
-              "tools_triggered": [
-                "client_list",
-                "invoice_create"
-              ],
+              "tools_triggered": "client_list, invoice_create",
               "expected_behavior": "Finds the client Acme Studio and creates one draft invoice for 30,000 INR before tax. No email is sent."
             },
             {
               "description": "Record a payment already received",
               "prompt": "Acme Studio paid the oldest unpaid invoice in full today. Mark it as paid.",
-              "tools_triggered": [
-                "invoice_list",
-                "invoice_mark_paid"
-              ],
+              "tools_triggered": "invoice_list, invoice_mark_paid",
               "expected_behavior": "Asks for confirmation, then marks that one invoice as paid. This only updates the record; no money moves."
             },
             {
               "description": "Project tasks",
               "prompt": "What is still open on the Website redesign project, and what is late?",
-              "tools_triggered": [
-                "project_list",
-                "task_list"
-              ],
+              "tools_triggered": "project_list, task_list",
               "expected_behavior": "Lists the open tasks of the project and points out the ones past their due date."
             },
             {
               "description": "Log an expense",
               "prompt": "Add an expense of 1,299 INR for software, paid today.",
-              "tools_triggered": [
-                "expense_create"
-              ],
+              "tools_triggered": "expense_create",
               "expected_behavior": "Creates one expense for 1,299 INR dated today and shows it."
             }
           ],
